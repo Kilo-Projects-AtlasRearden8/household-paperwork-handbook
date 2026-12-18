@@ -1,0 +1,10 @@
+{
+  "name": "household-paperwork-handbook",
+  "version": "1.0.0",
+  "description": "Markdown manual and static HTML site on building a paper filing system: categories, retention schedule, and a yearly purge routine.",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test tests/handbook.test.js"
+  }
+}

@@ -1,0 +1,217 @@
+/* Household Paperwork Handbook — site styles */
+/* Asdale Dynamics, LLC — plain, warm, readable */
+
+:root {
+  --bg: #ffffff;
+  --surface: #fafafa;
+  --ink: #1f2933;
+  --muted: #4b5563;
+  --line: #e5e7eb;
+  --accent: #7c3aed;
+  --accent-hover: #6d28d9;
+  --accent-bg: #f3e8ff;
+}
+
+* { box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  margin: 0;
+  font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif;
+  color: var(--ink);
+  background: var(--bg);
+  line-height: 1.6;
+}
+
+.wrapper {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 0 1.25rem;
+}
+
+.site-header {
+  background: var(--surface);
+  border-bottom: 1px solid var(--line);
+  padding: 2rem 0 1.5rem;
+}
+
+.site-title {
+  margin: 0 0 0.5rem;
+  font-size: 1.75rem;
+}
+
+.site-title a {
+  color: var(--ink);
+  text-decoration: none;
+}
+
+.site-title a:hover { color: var(--accent); }
+
+.site-deck {
+  margin: 0 0 0.5rem;
+  color: var(--muted);
+  font-size: 1rem;
+}
+
+.site-credit {
+  margin: 0 0 1rem;
+  color: var(--muted);
+  font-size: 0.875rem;
+}
+
+.site-nav {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.site-nav a {
+  color: var(--accent);
+  text-decoration: none;
+  font-weight: 500;
+  font-size: 0.9375rem;
+}
+
+.site-nav a:hover, .site-nav a:focus-underline {
+  text-decoration: underline;
+}
+
+.site-nav a[aria-current="page"] {
+  color: var(--ink);
+  text-decoration: underline;
+}
+
+main { padding: 2.5rem 0 4rem; }
+
+h1 { font-size: 1.875rem; margin-top: 0; }
+h2 { font-size: 1.375rem; margin-top: 2rem; }
+h3 { font-size: 1.125rem; margin-top: 1.5rem; }
+p { margin: 0 0 1rem; }
+
+ul, ol { margin: 0 0 1rem 1.25rem; }
+li { margin-bottom: 0.35rem; }
+
+a { color: var(--accent); text-decoration: underline; }
+a.button {
+  display: inline-block;
+  background: var(--accent);
+  color: #fff;
+  text-decoration: none;
+  padding: 0.6rem 1.1rem;
+  border-radius: 6px;
+  font-weight: 600;
+  font-size: 0.9375rem;
+}
+a.button:hover { background: var(--accent-hover); }
+a.button-outline {
+  display: inline-block;
+  border: 2px solid var(--accent);
+  color: var(--accent);
+  text-decoration: none;
+  padding: 0.55rem 1.05rem;
+  border-radius: 6px;
+  font-weight: 600;
+  font-size: 0.9375rem;
+}
+a.button-outline:hover { background: var(--accent-bg); }
+
+.hero { margin-bottom: 3rem; }
+.hero-actions { margin-top: 1.5rem; display: flex; gap: 0.75rem; flex-wrap: wrap; }
+
+.guides { margin-top: 1rem; }
+.card-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 1rem; margin-top: 1rem; }
+.card {
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 1.125rem;
+  background: var(--surface);
+}
+.card h3 { margin-top: 0; font-size: 1.1rem; }
+.card h3 a { color: var(--ink); text-decoration: none; }
+.card h3 a:hover { color: var(--accent); text-decoration: underline; }
+.card-link { margin-top: 0.6rem; display: inline-block; font-size: 0.875rem; font-weight: 600; color: var(--accent); text-decoration: none; }
+.card-link:hover { text-decoration: underline; }
+
+.print-note {
+  margin-top: 3rem;
+  padding: 1.25rem;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+}
+
+.breadcrumbs { font-size: 0.875rem; color: var(--muted); margin-bottom: 1rem; }
+
+.guide-page { margin-top: 1rem; }
+.guide-deck { color: var(--muted); font-size: 1.05rem; }
+.disclaimer {
+  font-size: 0.875rem;
+  color: var(--muted);
+  border-left: 3px solid var(--line);
+  padding-left: 0.75rem;
+  margin-bottom: 1.5rem;
+}
+
+.cheat-sheet {
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 1rem;
+  background: var(--surface);
+  margin-top: 1.5rem;
+}
+
+.checklist { margin-top: 1rem; border: 1px solid var(--line); border-radius: 8px; padding: 1rem; background: var(--surface); }
+.checklist fieldset { border: none; margin: 0; padding: 0; }
+.checklist legend { font-weight: 700; margin-bottom: 0.5rem; font-size: 1rem; }
+.checklist label { display: block; padding: 0.35rem 0.25rem; cursor: pointer; font-size: 0.95rem; }
+.checklist input { margin-right: 0.5rem; }
+.checklist button {
+  margin-top: 0.75rem;
+  background: #fff;
+  border: 1px solid var(--line);
+  padding: 0.35rem 0.75rem;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 0.9rem;
+}
+.checklist button:hover { background: var(--surface); }
+.checklist-msg { margin-top: 0.6rem; font-weight: 600; }
+
+.guide-nav { margin-top: 2rem; display: flex; gap: 1rem; flex-wrap: wrap; font-size: 0.9375rem; }
+.nav-prev, .nav-next { color: var(--accent); text-decoration: none; }
+.nav-prev:hover, .nav-next:hover { text-decoration: underline; }
+
+.site-footer {
+  margin-top: 3rem;
+  padding: 1.5rem 0;
+  border-top: 1px solid var(--line);
+  color: var(--muted);
+  font-size: 0.875rem;
+}
+.site-footer .wrapper { display: flex; flex-direction: column; gap: 0.35rem; }
+
+kbd {
+  border: 1px solid var(--line);
+  border-radius: 3px;
+  padding: 0.1rem 0.35rem;
+  font-size: 0.875rem;
+  background: var(--surface);
+}
+
+@media (max-width: 480px) {
+  .site-header { padding: 1.5rem 0 1rem; }
+  .hero-actions { flex-direction: column; }
+  a.button, a.button-outline { width: 100%; text-align: center; }
+}
+
+@media print {
+  body { background: #fff; color: #000; font-size: 11pt; line-height: 1.4; }
+  .site-header, .site-nav, .hero-actions, .print-note, .guide-nav, .site-footer, .card-link {
+    display: none !important;
+  }
+  .wrapper { max-width: none; padding: 0; }
+  a { color: #000; text-decoration: none; }
+  h2 { page-break-after: avoid; }
+  main { padding: 0; }
+}
