@@ -4,11 +4,17 @@ A markdown manual and static HTML site for building a paper filing system: five 
 
 By **Asdale Dynamics, LLC** — beginner-friendly guides and tools, plain English, step by step, never condescending.
 
+## Who This Is For
+
+You shove paper in drawers. The drawer overflows. You need a tax form, a lease, or a vaccine record and you cannot find it. You already try — labeled folders, a fifteen-minute weekly sort — but the system keeps collapsing because there is no category list, no retention schedule, and no purge routine.
+
+This handbook is for you. Five folders. One tray. Fifteen minutes a week. One afternoon once a year. No bins to buy, no color-coding to learn, no subscription required.
+
 ## What's Inside
 
 - `docs/categories.md` — the only five folders you need (Active, Reference, Tax & Money, Legal & Identity, Archive)
 - `docs/retention-schedule.md` — how long to keep each paper, plus shred vs. recycle rules
-- `docs/yearly-purge.md` — a one-afternoon, once-a-year purge routine with a checklist
+- `docs/yearly-purge.md` — a one-afternoon, once-a-year purge routine with a printable checklist
 - `site/` — static HTML version of all three guides; print any page with Ctrl+P / Cmd+P
 
 ## Usage
@@ -46,6 +52,18 @@ Run the automated checks:
 npm install
 npm test
 ```
+
+## Start Today in Fifteen Minutes
+
+You do not need to fix everything at once.
+
+1. Read the five-category system: `cat docs/categories.md`
+2. Set up one tray and five folders, then empty the tray once a week.
+3. Review the retention schedule before you toss anything: `cat docs/retention-schedule.md`
+4. Once a year, run the yearly purge: `cat docs/yearly-purge.md`
+
+Fifteen minutes a week, one tray, five folders. That is the whole habit.
+
 
 ## The Three Guides
 

@@ -23,6 +23,22 @@ function htmlLinks(html) {
   return links;
 }
 
+function countOpenTags(html, tag) {
+  const re = new RegExp(`<${tag}(\\s|>|/)`, 'gi');
+  let m;
+  let count = 0;
+  while ((m = re.exec(html))) count++;
+  return count;
+}
+
+function countCloseTags(html, tag) {
+  const re = new RegExp(`</${tag}>`, 'gi');
+  let m;
+  let count = 0;
+  while ((m = re.exec(html))) count++;
+  return count;
+}
+
 function wordCount(markdown) {
   return markdown
     .replace(/^#{1,6}\s+/gm, '')
@@ -59,6 +75,23 @@ describe('household paperwork handbook', () => {
     for (const doc of ['docs/categories.md', 'docs/retention-schedule.md', 'docs/yearly-purge.md']) {
       const content = read(doc);
       assert.ok(!/TODO|FIXME|placeholder|Lorem ipsum|TBD/i.test(content), `${doc} has no placeholder content`);
+    }
+  });
+
+  test('categories doc builds on the 15-minute weekly habit', () => {
+    const content = read('docs/categories.md');
+    assert.ok(/15.?minute|fifteen minute/i.test(content), 'categories doc references the 15-minute weekly habit');
+  });
+
+  test('site HTML files have balanced structural tags', () => {
+    const structural = ['html', 'head', 'body', 'header', 'main', 'footer', 'nav', 'section', 'article'];
+    for (const page of ['index.html', 'categories.html', 'retention-schedule.html', 'yearly-purge.html']) {
+      const html = read('site/' + page);
+      for (const tag of structural) {
+        const open = countOpenTags(html, tag);
+        const close = countCloseTags(html, tag);
+        assert.strictEqual(open, close, `site/${page} has unbalanced <${tag}> tags: ${open} open, ${close} close`);
+      }
     }
   });
 

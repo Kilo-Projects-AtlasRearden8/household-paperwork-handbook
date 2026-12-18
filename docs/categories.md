@@ -34,6 +34,8 @@ Keep these five folders in one box, one drawer, or one shelf. That box is your f
 
 Have one tray or basket where new paper lands. Mail, school flyers, receipts you want to keep — everything goes in the tray first. Once a week, empty the tray into the five folders. That weekly emptying is the habit that keeps the system alive. Without it, folders become drawers again.
 
+If you already spend fifteen minutes a week sorting paper, you are halfway there. The five folders give those fifteen minutes a destination. Instead of deciding where each paper goes every time, you already know: Active, Reference, Tax & Money, Legal & Identity, or Archive. Fifteen minutes a week, one tray, five folders. That is the whole habit.
+
 ## What Belongs Where: Quick Examples
 
 | Paper | Category |
